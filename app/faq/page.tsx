@@ -6,7 +6,7 @@ import { Faq } from '@/components/site/faq'
 export const metadata: Metadata = {
   title: 'FAQ',
   description:
-    'Frequently asked questions about our home tuition services, tutors, boards, timings and fees.',
+    'Answers to common questions about home tuition enquiries, subjects, curricula, schedules and getting started.'
 }
 
 export default function FaqPage() {
@@ -15,7 +15,7 @@ export default function FaqPage() {
       <PageHero
         eyebrow="FAQ"
         title="Frequently asked questions"
-        description="Everything you need to know about our home tuition services."
+        description="A quick guide to sharing your requirements and arranging lessons at home."
         breadcrumbItems={[{ label: 'FAQ' }]}
       />
       <Faq />

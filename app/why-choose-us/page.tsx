@@ -6,7 +6,7 @@ import { WhyChooseUs } from '@/components/site/why-choose-us'
 export const metadata: Metadata = {
   title: 'Why Choose Us',
   description:
-    'Discover why parents in Bowenpally trust Narendar Home Tuitions — experienced verified tutors, one-to-one learning, flexible timings and affordable fees.',
+    'Explore how one-to-one home tutoring can support school learning in Bowenpally, from subject-focused lessons to a schedule discussed around family needs.',
 }
 
 export default function WhyChooseUsPage() {
@@ -14,8 +14,8 @@ export default function WhyChooseUsPage() {
     <PageShell>
       <PageHero
         eyebrow="Why Choose Us"
-        title="Why parents trust Narendar Home Tuitions Bowenpally"
-        description="We combine great tutors with a proven learning system designed to deliver real, measurable results."
+        title="A home-tuition approach shaped around the learner"
+        description="Start with the student’s subjects, syllabus and goals. We’ll talk through tutor availability and the kind of one-to-one support that may fit."
         breadcrumbItems={[{ label: 'Why Choose Us' }]}
       />
       <WhyChooseUs />

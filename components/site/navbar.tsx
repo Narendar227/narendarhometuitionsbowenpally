@@ -14,7 +14,7 @@ const NAV_LINKS = [
   { label: 'Services', href: '/services' },
   { label: 'Service Zones', href: '/services-zones' },
   { label: 'Why Choose Us', href: '/why-choose-us' },
-  { label: 'Testimonials', href: '/testimonials' },
+  { label: 'Family Feedback', href: '/testimonials' },
   { label: 'FAQ', href: '/faq' },
   { label: 'Contact', href: '/contact' },
 ]

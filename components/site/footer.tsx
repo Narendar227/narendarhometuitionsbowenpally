@@ -7,18 +7,18 @@ const QUICK_LINKS = [
   { label: 'Home', href: '/' },
   { label: 'About', href: '/about' },
   { label: 'Why Choose Us', href: '/why-choose-us' },
-  { label: 'Testimonials', href: '/testimonials' },
+  { label: 'Family Feedback', href: '/testimonials' },
   { label: 'FAQ', href: '/faq' },
   { label: 'Contact', href: '/contact' },
 ]
 
 const SERVICES = [
-  'Premium Home Tuition',
-  'Certified Private Tutors',
-  'Personalized One-to-One Sessions',
-  'Board Exam Coaching',
-  'Concept Clarity & Practice',
-  'Academic Excellence Programs',
+  'One-to-one home tuition',
+  'Subject-wise learning support',
+  'School syllabus guidance',
+  'Exam and revision support',
+  'Homework and concept practice',
+  'Tutor enquiries for families',
 ]
 
 const AREAS = [
@@ -46,7 +46,7 @@ export function Footer() {
               />
             </span>
             <p className="max-w-xs text-sm leading-relaxed text-brand-foreground/75">
-              A home tuition service focused on Bowenpally and nearby North Hyderabad and Secunderabad neighborhoods, helping families find thoughtful academic support near home.
+              Narendar Home Tuitions helps families in Bowenpally explore private tutors and one-to-one learning support shaped around a student’s class, subjects and routine.
             </p>
             <p className="font-serif text-lg font-semibold text-gold">Learn Today, Lead Tomorrow</p>
           </div>
@@ -125,7 +125,7 @@ export function Footer() {
           </p>
           <div className="flex items-center gap-5 text-sm text-brand-foreground/70">
             <Link href="/" className="transition-colors hover:text-gold">
-              Privacy Policy
+              Home
             </Link>
             <Link href="/contact" className="transition-colors hover:text-gold">
               Contact

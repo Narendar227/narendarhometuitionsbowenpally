@@ -6,7 +6,7 @@ import { Curriculum } from '@/components/site/curriculum'
 export const metadata: Metadata = {
   title: 'Subjects',
   description:
-    'All subjects, all classes, all boards. From Maths and Science to languages and commerce, we have the right tutor for every student.',
+    'Explore home tuition by subject and school stage. Tell us the student’s class, board and learning priorities to discuss a suitable tutor.'
 }
 
 export default function SubjectsPage() {
@@ -14,8 +14,8 @@ export default function SubjectsPage() {
     <PageShell>
       <PageHero
         eyebrow="Subjects"
-        title="All subjects, all classes, all boards"
-        description="Whatever the subject or grade, we have the right tutor to help your child succeed."
+        title="Subjects and school stages"
+        description="From core school subjects to higher-study support, share what the learner is working on and we’ll discuss the next step."
         breadcrumbItems={[
           { label: 'Services', href: '/services' },
           { label: 'Subjects' },

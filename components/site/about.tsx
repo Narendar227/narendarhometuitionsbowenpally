@@ -34,17 +34,14 @@ export function About() {
           <SectionHeading
             align="left"
             eyebrow="About Us"
-            title="Transforming Education through Dedicated Home Tutoring"
+            title="Personal attention makes room for real progress"
           />
           <ScrollReveal delay={80} className="flex flex-col gap-4 text-base leading-relaxed text-muted-foreground">
             <p>
-              Narendar Home Tuitions supports families looking for one-to-one home tuition in Bowenpally, Hyderabad. We focus on thoughtful matching and quality learning through
-              one-to-one personalized learning with highly qualified and experienced tutors who understand
-              each student's unique learning style and academic needs.
+              Narendar Home Tuitions helps families in Bowenpally explore private tutoring that fits their child’s schoolwork and daily routine. Lessons at home give students room to ask questions, work through difficult topics and learn at a comfortable pace.
             </p>
             <p>
-              Our comprehensive approach combines structured curriculum, interactive teaching methods,
-              and regular performance assessments. Whether your child needs foundation building, board exam preparation, or help with a core subject, tutor recommendations are shaped around the learner&apos;s needs and the family&apos;s preferred schedule.
+              Start with a conversation about the learner’s class, board, subjects and goals. We use those details to discuss a suitable tutor and schedule, whether the priority is strengthening foundations, keeping up with class or preparing for exams.
             </p>
           </ScrollReveal>
 

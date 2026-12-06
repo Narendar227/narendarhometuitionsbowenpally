@@ -31,10 +31,10 @@ export function Areas({ isHomepage = true }: { isHomepage?: boolean }) {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Service Zones"
-          title={isHomepage ? 'Home tuition around Bowenpally' : 'Bowenpally service zones'}
+          title={isHomepage ? 'Home tuition around Bowenpally' : 'Check tutor availability in your area'}
           description={isHomepage
-            ? 'Explore home tuition enquiries in Bowenpally and nearby North Hyderabad and Secunderabad neighborhoods. Choose your locality and share the student’s class, subjects and preferred schedule.'
-            : 'Our Bowenpally service area includes Old Bowenpally, Ferozguda, Balanagar, Hasmathpet and nearby neighborhoods. Contact us to confirm tutor availability for your address.'
+            ? 'Looking for a private tutor near home? Send us your locality, the student’s subjects and a preferred schedule. We’ll check whether a suitable home tutor is available.'
+            : 'Our home-tuition enquiries come from Bowenpally, Old Bowenpally, Ferozguda, Balanagar, Hasmathpet and nearby neighbourhoods. Share your exact area so we can confirm current coverage.'
           }
           className="mx-auto"
         />

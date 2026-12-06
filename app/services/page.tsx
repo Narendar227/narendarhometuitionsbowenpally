@@ -5,9 +5,9 @@ import { Services } from '@/components/site/services'
 import { HowItWorks } from '@/components/site/how-it-works'
 
 export const metadata: Metadata = {
-  title: 'Services',
+  title: 'Home Tuition Services',
   description:
-    'Explore our home tutoring services — home tuition, private tutors, one-to-one tutoring, exam preparation, homework help and academic improvement.',
+    'Explore home tuition options in Bowenpally, from subject-focused lessons and homework support to revision for school assessments.'
 }
 
 export default function ServicesPage() {
@@ -15,8 +15,8 @@ export default function ServicesPage() {
     <PageShell>
       <PageHero
         eyebrow="Services"
-        title="Complete home tutoring solutions"
-        description="From everyday homework help to full exam preparation, we offer the right support for every learning goal."
+        title="One-to-one support for school learning"
+        description="Discuss the student’s class, subjects and goals with us. We’ll help you explore a home-tuition arrangement that fits."
         breadcrumbItems={[{ label: 'Services' }]}
       />
       <Services />

@@ -6,7 +6,7 @@ import { JoinParentForm } from '@/components/site/join-parent-form'
 export const metadata: Metadata = {
   title: 'Join as Parent',
   description:
-    'Request a home tutor for your child. Share your requirements and our team will match you with a suitable, verified tutor.',
+    'Tell Narendar Home Tuitions about your child’s class, subjects and schedule to discuss private tutor availability in Bowenpally and nearby areas.'
 }
 
 export default function JoinParentPage() {
@@ -14,8 +14,8 @@ export default function JoinParentPage() {
     <PageShell>
       <PageHero
         eyebrow="Join as Parent"
-        title="Find the right tutor for your child"
-        description="Fill in your details and requirements below. Our team will contact you shortly to match you with a suitable, verified tutor."
+        title="Find a home tutor for your learner"
+        description="Tell us the learner’s grade, subjects, locality and ideal lesson times. We’ll review your enquiry and discuss the next steps together."
         breadcrumbItems={[{ label: 'Join as Parent' }]}
       />
       <section className="bg-secondary/40 py-16 lg:py-20">

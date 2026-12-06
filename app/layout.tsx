@@ -20,11 +20,11 @@ const siteUrl = 'https://narendarhometuitions.com'
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'Narendar Home Tuitions Bowenpally | Home Tutors in Bowenpally, Hyderabad',
-    template: '%s | Narendar Home Tuitions Bowenpally',
+    default: 'Home Tuition in Bowenpally | Narendar Home Tuitions',
+    template: '%s | Narendar Home Tuitions',
   },
   description:
-    'Narendar Home Tuitions Bowenpally helps families enquire about one-to-one home tuition in Bowenpally, Hyderabad for school classes, core subjects and CBSE, ICSE or State Board learning needs.',
+    'Explore one-to-one home tuition in Bowenpally, Hyderabad. Narendar Home Tuitions helps families discuss subject-wise support, school curricula and tutor availability.',
   keywords: [
     'home tuition Hyderabad',
     'home tutors Bowenpally',
@@ -48,9 +48,9 @@ export const metadata: Metadata = {
     locale: 'en_IN',
     url: siteUrl,
     siteName: 'Narendar Home Tuitions',
-    title: 'Narendar Home Tuitions Bowenpally | Home Tutors in Bowenpally, Hyderabad',
+    title: 'Home Tuition in Bowenpally | Narendar Home Tuitions',
     description:
-      'Expert home tutors for school students in Bowenpally and nearby North Hyderabad and Secunderabad neighborhoods. Personalized learning with experienced tutors. Learn Today, Lead Tomorrow.',
+      'Ask about home tuition in Bowenpally, Hyderabad. Share your student’s class, subjects, board, locality and schedule to discuss tutoring availability with Narendar Home Tuitions.',
     images: [
       {
         url: '/images/narendar-logo.png',
@@ -62,9 +62,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Narendar Home Tuitions Bowenpally | Home Tutors in Bowenpally, Hyderabad',
+    title: 'Home Tuition in Bowenpally | Narendar Home Tuitions',
     description:
-      'Home tuition enquiries for school students in Bowenpally and nearby North Hyderabad and Secunderabad neighborhoods.',
+      'Enquire about private home tutors and one-to-one tutoring in Bowenpally. Share your student’s class, subjects and preferred schedule.',
     images: ['/images/narendar-logo.png'],
   },
   robots: {

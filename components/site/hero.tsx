@@ -26,8 +26,7 @@ export function Hero() {
         <div className="flex flex-col items-start gap-6">
           <ScrollReveal delay={80}>
             <h1 className="font-serif text-4xl font-semibold leading-[1.08] text-balance text-brand sm:text-5xl lg:text-6xl">
-              Narendar Home Tuitions{' '}
-              {' '}
+              A better way to learn, right at home in{' '}
               <span className="relative whitespace-nowrap text-brand">
                 Bowenpally
                 <span
@@ -40,7 +39,7 @@ export function Hero() {
 
           <ScrollReveal delay={160}>
             <p className="max-w-xl text-lg leading-relaxed text-pretty text-muted-foreground">
-              Thoughtful one-to-one home tuition support for school students in Bowenpally and nearby North Hyderabad and Secunderabad neighborhoods, with enquiries welcomed for core subjects and CBSE, ICSE and State Board learning needs.
+              Personalised home tuition for school students in Bowenpally. Find focused support in core subjects, discuss your child’s curriculum and make learning fit more naturally into the family’s routine.
             </p>
           </ScrollReveal>
 
@@ -90,8 +89,8 @@ export function Hero() {
                 <CheckCircle2 className="size-6" />
               </span>
               <div>
-                <p className="text-sm font-bold text-brand">Verified Tutors</p>
-                <p className="text-xs text-muted-foreground">Background checked</p>
+                <p className="text-sm font-bold text-brand">A tutor who fits</p>
+                <p className="text-xs text-muted-foreground">Matched to your needs</p>
               </div>
             </div>
 

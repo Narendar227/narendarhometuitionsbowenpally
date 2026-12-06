@@ -6,7 +6,7 @@ import { JoinTutorForm } from '@/components/site/join-tutor-form'
 export const metadata: Metadata = {
   title: 'Join as Tutor',
   description:
-    'Register as a home tutor with Narendar Home Tuitions Bowenpally. Share your qualifications and experience to get matched with students near you.',
+    'Tell us about your teaching subjects, experience and preferred areas using the tutor enquiry form for Narendar Home Tuitions.'
 }
 
 export default function JoinTutorPage() {
@@ -14,8 +14,8 @@ export default function JoinTutorPage() {
     <PageShell>
       <PageHero
         eyebrow="Join as Tutor"
-        title="Become a home tutor with us"
-        description="Register your profile below. Our team will review your details and contact you if you are shortlisted for teaching opportunities."
+        title="Share your tutor profile"
+        description="Tell us about your qualifications, subjects and availability. Your details will open in WhatsApp so you can send your enquiry to our team."
         breadcrumbItems={[{ label: 'Join as Tutor' }]}
       />
       <section className="bg-secondary/40 py-16 lg:py-20">

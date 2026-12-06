@@ -54,8 +54,8 @@ export function Curriculum() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Subjects We Teach"
-          title="All subjects, all classes, all boards"
-          description="Whatever the subject or grade, we have the right tutor to help your child succeed."
+          title="Tuition shaped around the school syllabus"
+          description="Explore subject-wise home tuition for different school stages and curricula. Tell us what the student is learning and where extra guidance would help."
           className="mx-auto"
         />
 
@@ -79,7 +79,7 @@ export function Curriculum() {
           <ScrollReveal className="rounded-3xl border border-border bg-card p-8 shadow-sm">
             <h3 className="font-serif text-2xl font-semibold text-brand">Classes We Cover</h3>
             <p className="mt-1 text-sm text-muted-foreground">
-              From early years to higher education.
+              Support for school learners through higher studies.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               {CLASSES.map((cls) => (
@@ -96,7 +96,7 @@ export function Curriculum() {
           <ScrollReveal delay={100} className="rounded-3xl border border-border bg-card p-8 shadow-sm">
             <h3 className="font-serif text-2xl font-semibold text-brand">Boards We Support</h3>
             <p className="mt-1 text-sm text-muted-foreground">
-              Expert tutors for every major curriculum.
+              Share the student’s board when you enquire.
             </p>
             <ul className="mt-6 flex flex-col gap-3">
               {BOARDS.map((board) => (

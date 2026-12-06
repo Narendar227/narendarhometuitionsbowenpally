@@ -32,8 +32,8 @@ export function Contact() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           eyebrow="Get in touch"
-          title="Get in Touch with Narendar Home Tuitions"
-          description="Looking for a home tutor in Bowenpally, Balanagar or nearby Secunderabad? Share your child’s class, subjects and schedule so we can discuss suitable tutor options."
+          title="Let’s talk about learning at home"
+          description="Tell us the student’s class, subjects, location and preferred schedule. We’ll use your enquiry to discuss home-tuition options in Bowenpally and nearby areas."
           className="mx-auto"
         />
 
@@ -43,7 +43,7 @@ export function Contact() {
             <div className="rounded-3xl bg-brand p-8 text-brand-foreground shadow-xl shadow-brand/20">
               <h3 className="font-serif text-2xl font-semibold">Get in touch</h3>
               <p className="mt-2 text-sm text-brand-foreground/80">
-                We’re available all week to answer your questions.
+                Have a question about home tuition? Send us the details and we’ll follow up.
               </p>
 
               <ul className="mt-7 flex flex-col gap-5">
@@ -200,11 +200,11 @@ export function Contact() {
                     className="mt-2 h-13 gap-2 rounded-full bg-brand text-base font-semibold text-brand-foreground hover:bg-brand/90"
                   >
                     <Send className="size-4" />
-                    Get a Free Consultation
+                    Send your enquiry
                   </Button>
                   <p className="flex items-center justify-center gap-1.5 text-xs text-muted-foreground">
                     <Mail className="size-3.5" />
-                    We’ll respond within a few hours.
+                    We’ll use these details to follow up about your request.
                   </p>
                 </form>
               )}

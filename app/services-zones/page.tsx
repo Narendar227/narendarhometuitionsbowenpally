@@ -4,9 +4,9 @@ import { PageHero } from '@/components/site/page-hero'
 import { Areas } from '@/components/site/areas'
 
 export const metadata: Metadata = {
-  title: 'Service Zones | Narendar Home Tuitions',
+  title: 'Home Tuition Areas in Bowenpally',
   description:
-    'Explore home tuition service zones around Bowenpally, including Old Bowenpally, Ferozguda, Balanagar, Hasmathpet and nearby North Hyderabad and Secunderabad neighborhoods.',
+    'Check current home-tutor availability in Bowenpally, Old Bowenpally, Ferozguda, Balanagar, Hasmathpet and nearby localities.',
   keywords: [
     'service zones',
     'coverage areas',
@@ -21,8 +21,8 @@ export default function ServiceZonesPage() {
     <PageShell>
       <PageHero
         eyebrow="Service Zones"
-        title="Our Coverage Areas"
-        description="We welcome home tuition enquiries from Bowenpally, Old Bowenpally, Ferozguda, Balanagar, Hasmathpet and nearby North Hyderabad and Secunderabad neighborhoods. Contact us to confirm tutor availability for your locality."
+        title="Home tuition around Bowenpally"
+        description="Share your locality to check whether a private tutor is currently available in Bowenpally, Old Bowenpally, Ferozguda, Balanagar, Hasmathpet or a nearby area."
         breadcrumbItems={[
           { label: 'Services', href: '/services' },
           { label: 'Service Zones' },

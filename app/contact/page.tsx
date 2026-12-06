@@ -6,7 +6,7 @@ import { MapSection } from '@/components/site/map-section'
 export const metadata: Metadata = {
   title: 'Contact',
   description:
-    'Get in touch with Narendar Home Tuitions in Bowenpally, Hyderabad. Call, WhatsApp or send a message to book a parent enquiry.',
+    'Contact Narendar Home Tuitions in Bowenpally to discuss private tutors, subject-wise tuition, school classes and current availability for your family.'
 }
 
 export default function ContactPage() {
@@ -14,8 +14,8 @@ export default function ContactPage() {
     <PageShell>
       <PageHero
         eyebrow="Contact"
-        title="Get in touch with us"
-        description="Reach out and we'll match your child with the perfect tutor. Call, WhatsApp or send us a message."
+        title="Tell us what learning support you need"
+        description="Share the student’s class, subjects and preferred schedule. Call, WhatsApp or send an enquiry to discuss home tutoring in Bowenpally."
         breadcrumbItems={[{ label: 'Contact Us' }]}
       />
       <MapSection />
