@@ -15,7 +15,7 @@ export default function ContactPage() {
       <PageHero
         eyebrow="Contact"
         title="Tell us what learning support you need"
-        description="Share the student’s class, subjects and preferred schedule. Call, WhatsApp or send an enquiry to discuss home tutoring in Bowenpally."
+        description="Share the student’s class, subjects and preferred schedule on WhatsApp or through the enquiry form to discuss home tutoring in Bowenpally."
         breadcrumbItems={[{ label: 'Contact Us' }]}
       />
       <MapSection />

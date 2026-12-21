@@ -53,9 +53,9 @@ export const metadata: Metadata = {
       'Ask about home tuition in Bowenpally, Hyderabad. Share your student’s class, subjects, board, locality and schedule to discuss tutoring availability with Narendar Home Tuitions.',
     images: [
       {
-        url: '/images/narendar-logo.png',
-        width: 1200,
-        height: 1200,
+        url: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Narendar%20Home%20Tuitions%20Bowenpally%20Logo-o0UlohrAJea4qj4dKlr7rllP4EW3oO.png',
+        width: 1536,
+        height: 1024,
         alt: 'Narendar Home Tuitions logo',
       },
     ],
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     title: 'Home Tuition in Bowenpally | Narendar Home Tuitions',
     description:
       'Enquire about private home tutors and one-to-one tutoring in Bowenpally. Share your student’s class, subjects and preferred schedule.',
-    images: ['/images/narendar-logo.png'],
+    images: ['https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Narendar%20Home%20Tuitions%20Bowenpally%20Logo-o0UlohrAJea4qj4dKlr7rllP4EW3oO.png'],
   },
   robots: {
     index: true,
@@ -76,7 +76,7 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   colorScheme: 'light',
-  themeColor: '#053067',
+  themeColor: '#07327f',
   width: 'device-width',
   initialScale: 1,
 }
@@ -86,9 +86,9 @@ const jsonLd = {
   '@type': 'LocalBusiness',
   '@id': `${siteUrl}#business`,
   name: 'Narendar Home Tuitions',
-  image: `${siteUrl}/images/narendar-logo.png`,
+  image: 'https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Narendar%20Home%20Tuitions%20Bowenpally%20Logo-o0UlohrAJea4qj4dKlr7rllP4EW3oO.png',
   url: siteUrl,
-  telephone: '+91-6302267422',
+  telephone: '+91-6304079622',
   slogan: 'Learn Today, Lead Tomorrow',
   description:
     'Home tuition enquiries for families in Bowenpally, Hyderabad, including nearby North Hyderabad and Secunderabad neighborhoods.',

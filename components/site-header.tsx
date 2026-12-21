@@ -39,10 +39,11 @@ export function SiteHeader() {
         <Link href="/" className="flex shrink-0 items-center gap-3">
           <span className="flex size-11 items-center justify-center overflow-hidden rounded-xl bg-card shadow-sm ring-1 ring-border md:size-12">
             <Image
-              src="/images/narendar-logo.png"
+              src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Narendar%20Home%20Tuitions%20Bowenpally%20Logo-o0UlohrAJea4qj4dKlr7rllP4EW3oO.png"
               alt={`${BUSINESS_NAME} logo`}
-              width={96}
-              height={96}
+              width={1536}
+              height={1024}
+              unoptimized
               priority
               className="size-full object-contain"
             />
